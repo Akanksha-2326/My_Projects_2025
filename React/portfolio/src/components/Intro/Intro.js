@@ -8,10 +8,10 @@ const Intro = () => {
       <div className="introContent">
         <h3 className="hello">Hello,</h3>
         <h2>I am </h2>
-        <h2 className="introName">Harshit Chouksey</h2>
+        <h2 className="introName">Akanksha Lodhe </h2>
 
         <p className="introPara">
-          Skilled and passionate Front end Developer with 2.5+ years of hands on
+          Skilled and passionate Front end Developer with 3+ years of hands on
           working expirence <br />
           with latest front end tools and techniques.
           <br /> My tech stack includes React ,Javascript, HTML, CSS, Azure,
